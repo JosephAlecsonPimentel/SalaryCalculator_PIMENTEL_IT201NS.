@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SalaryCalculator_PIMENTEL_IT201NS", "..\SalaryCalculator_PIMENTEL_IT201NS\SalaryCalculator_PIMENTEL_IT201NS\SalaryCalculator_PIMENTEL_IT201NS.csproj", "{C4734000-1B9A-44DB-8791-17BD74159CED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C4734000-1B9A-44DB-8791-17BD74159CED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C4734000-1B9A-44DB-8791-17BD74159CED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C4734000-1B9A-44DB-8791-17BD74159CED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C4734000-1B9A-44DB-8791-17BD74159CED}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {13995477-9720-40CD-AF44-8CA37FE5A86A}
+	EndGlobalSection
+EndGlobal
